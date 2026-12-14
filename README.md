@@ -126,7 +126,7 @@ ContestPusher is MIT licentie. Broncode: [github.com/pe5jw/ContestPusher](https:
 
 Vind je het nuttig? Help de ontwikkeling met een kleine donatie — elke koffie telt! ☕
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Doneer-FF5E5B?logo=ko-fi)](https://ko-fi.com/contestpusher)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Doneer-FF5E5B?logo=ko-fi)](https://ko-fi.com/pe5jw)
 
 ---
 
